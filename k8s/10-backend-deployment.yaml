@@ -19,7 +19,7 @@ spec:
         - name: ghcr-creds
       containers:
         - name: backend
-          image: ghcr.io/jordynzhu/module_6_part3-backend:b869a3a2d868051f2a0e86e21c2cdb795c94693a
+          image: ghcr.io/jordynzhu/module_6_part3-backend:9efc257a270e73c3ae43504917c797b0705fdcf5
           imagePullPolicy: IfNotPresent
           ports:
             - name: http
